@@ -47,4 +47,6 @@ jobs:
           file: standalone/Dockerfile
           platforms: linux/arm64/v8
           push: true
-          tags: ${{ secrets.DOCKERHUB_USERNAME }}/jkbms-rs485-standalone:latest
+          tags: |
+            ${{ secrets.DOCKERHUB_USERNAME }}/jkbms-rs485-standalone:latest
+            ${{ secrets.DOCKERHUB_USERNAME }}/jkbms-rs485-standalone:latest-arm64
